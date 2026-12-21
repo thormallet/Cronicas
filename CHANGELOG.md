@@ -1,6 +1,23 @@
 # Crônicas — Notas de Versão
 
-Versão atual: **D.0.3**
+Versão atual: **D.1.1.2**
+
+## D.1.1.2 (2026-12-21) — D.1.1.2
+### Novidades
+- Retratos 16-Bit completamente reconstruídos com 4 silhuetas reais (bebê no cueiro, criança, mulher adulta e homem adulto), 4 tons de pele, cabelos que embranquecem com a idade, barbas, coroas, chapéus, capuzes, elmos, trajes femininos e masculinos próprios e piscar natural sincronizado com a respiração.
+- Ciclo das Estações (Verão e Inverno) com cenários sazonais, partículas de clima no retrato, risco de geadas/carestia e gestão de Exaustão ao longo do ano.
+- Ofícios, oficinas e 22 guildas vivas com encomendas, episódios de oficina, promoções internas e obras-primas.
+- Reforma moral e virtudes com a chegada da Fé, 14 atributos secundários, 18 condições físicas e mentais, matrimônio sacramental, Política de Corte e formação de filhos (dote, preceptor e trilha).
+- Genética dinástica com herança de traços físicos entre gerações e novo Modal de Guarda-Roupa com 18 peças.
+- Expansão narrativa para 138 eventos históricos e 9 arcos narrativos completos, com curva de dificuldade Medieval Severo.
+- Modo offline instalável (PWA), salvamento mais rápido e exportação/importação de backup em arquivo .json.
+- Áudio 16-bit otimizado com carregamento mais leve mantendo a fidelidade sonora.
+### Correções
+- Fila prioritária de janelas exibindo apenas um modal por vez, eliminando sobreposições entre Epitáfio, Criador de Dinastia, eventos e fichas.
+- Fichas de personagem ajustadas para exibir Beleza e cartões da aba de relações mais limpos.
+- Corrigidos cliques bloqueados em botões internos de dote, preceptor, trilha de filhos e controles do Guarda-Roupa, além do ajuste de largura em telas pequenas de celular.
+- Corrigida a crônica sazonal para que entradas sem estação nunca saltem para blocos antigos fora da rolagem.
+- Corrigido o piscar desalinhado dos retratos e eliminados recortes, chapéus deslocados e bebês ou crianças com proporção de adulto.
 
 ## D.0.3 (2026-11-23) — Linhagens, Sucessão Dinástica e Ilustrações Exclusivas
 ### Novidades
