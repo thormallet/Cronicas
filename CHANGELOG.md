@@ -1,6 +1,23 @@
 # Crônicas — Notas de Versão
 
-Versão atual: **D.1.1.2**
+Versão atual: **D.1.1.3**
+
+## D.1.1.3 (2026-12-23) — Polimento do Guarda-Roupa, Retratos e Fluxo de Jogo
+### Novidades
+- Todos os 5 mantos e capas do Guarda-Roupa agora aparecem no retrato ao provar ou vestir, incluindo o Manto Grosso de Lã Parda, Capa Encerada de Monteiro, Sobretudo de Pele de Loba, Capa de Veludo Carmesim e Manto Real com Barra de Arminho.
+- Novos visuais exclusivos adicionados ao Guarda-Roupa: Jubão de Ofício da Guilda, Veste Talar de Letrado, Toga Solene de Grão-Mestre e Veste de Seda & Veludo Real, além de versões compatíveis para homens e mulheres.
+- Broche & Corrente de Ouro da Casa completamente refeito, agora visível e posicionado no peito sobre trajes e mantos.
+- Eventos principais e interações aleatórias com personagens ou oficina agora se intercalam entre as estações, com proteção contra repetições seguidas.
+- Avisos rápidos (toasts) reposicionados para não cobrir os botões do topo nem as abas no celular, e agora podem ser fechados imediatamente ao clicar ou tocar no ×.
+- Simplificação do nascimento e da sucessão familiar: todos os filhos reconhecidos possuem os mesmos direitos na linhagem.
+### Correções
+- Molduras heráldicas ajustadas para encostar perfeitamente nas bordas do retrato, sem vazamento de fundo ao redor.
+- Corrigida a piscada amarela ao redor do retrato sempre que um botão era clicado.
+- Corrigido o encaixe de pescoço, ombros e mangas nos trajes, mantos e chapéus masculinos e femininos, incluindo cabelos sob capuzes e boinas.
+- Corrigidos os retratos de recém-nascidos (que apareciam como adultos ao nascer) e de crianças e bebês (queixo, orelha, frestas na gola, mangas, cueiro e trajes nobres aos 12 anos).
+- Na Ficha do Personagem, Fé voltou a aparecer nos Atributos Básicos no lugar de Beleza duplicada (que segue em Temperamentos).
+- Corrigido o pedido de casamento para que a negociação de dote e avisos de recusa não fiquem atrás da ficha do personagem.
+- Trava de repetição das ações por estação corrigida: ao chegar em 0% de rendimento o botão fica desabilitado, e limites anuais de política e expedições agora renovam apenas na virada do ano.
 
 ## D.1.1.2 (2026-12-21) — D.1.1.2
 ### Novidades
